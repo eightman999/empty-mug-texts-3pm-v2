@@ -1,6 +1,6 @@
 import os
 
-TEXT = "3 PM check-in: still empty, still judging your water bottle. One refill and I keep your secrets from the 4 PM meeting."
+TEXT = "It's 3 PM, I'm empty, and your water bottle is getting smug. Refill me now and I'll warm your hands through the budget review like nothing happened."
 
 
 def main() -> None:
